@@ -1,0 +1,30 @@
+{
+  "seriesId": "148.3_INIVELNAL_DICI_M_26",
+  "source": "INDEC · API Series de Tiempo (datos.gob.ar)",
+  "lastPublishedMonth": "2026-10",
+  "note": "El IPC de noviembre 2026 se publica el 15 de diciembre de 2026 según calendario INDEC.",
+  "points": [
+    { "period": "2025-01", "monthlyPct": 2.2, "indexValue": 7982.1 },
+    { "period": "2025-02", "monthlyPct": 2.4, "indexValue": 8173.7 },
+    { "period": "2025-03", "monthlyPct": 3.7, "indexValue": 8476.1 },
+    { "period": "2025-04", "monthlyPct": 2.8, "indexValue": 8713.4 },
+    { "period": "2025-05", "monthlyPct": 2.3, "indexValue": 8913.8 },
+    { "period": "2025-06", "monthlyPct": 2.1, "indexValue": 9101.0 },
+    { "period": "2025-07", "monthlyPct": 2.4, "indexValue": 9319.4 },
+    { "period": "2025-08", "monthlyPct": 2.3, "indexValue": 9533.8 },
+    { "period": "2025-09", "monthlyPct": 2.5, "indexValue": 9772.1 },
+    { "period": "2025-10", "monthlyPct": 2.4, "indexValue": 10006.6 },
+    { "period": "2025-11", "monthlyPct": 2.3, "indexValue": 10236.8 },
+    { "period": "2025-12", "monthlyPct": 2.5, "indexValue": 10492.7 },
+    { "period": "2026-01", "monthlyPct": 2.6, "indexValue": 10765.5 },
+    { "period": "2026-02", "monthlyPct": 2.5, "indexValue": 11034.6 },
+    { "period": "2026-03", "monthlyPct": 2.9, "indexValue": 11354.6 },
+    { "period": "2026-04", "monthlyPct": 2.4, "indexValue": 11627.1 },
+    { "period": "2026-05", "monthlyPct": 2.3, "indexValue": 11894.5 },
+    { "period": "2026-06", "monthlyPct": 2.2, "indexValue": 12156.2 },
+    { "period": "2026-07", "monthlyPct": 2.4, "indexValue": 12447.9 },
+    { "period": "2026-08", "monthlyPct": 2.1, "indexValue": 12709.3 },
+    { "period": "2026-09", "monthlyPct": 2.2, "indexValue": 12988.9 },
+    { "period": "2026-10", "monthlyPct": 2.2, "indexValue": 13274.7 }
+  ]
+}
